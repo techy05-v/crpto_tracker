@@ -1,0 +1,275 @@
+/* Professional Crypto UI - Home.css */
+
+/* General Home Container */
+.home {
+    padding-bottom: 100px;
+    font-family: 'Inter', sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Hero Section */
+  .hero {
+    max-width: 780px;
+    margin: 80px auto 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+  
+  .hero h1 {
+    font-size: max(4vw, 48px);
+    font-weight: 800;
+    background: linear-gradient(90deg, #3a7bd5, #00d2ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin: 0;
+  }
+  
+  .hero p {
+    width: 70%;
+    color: #c9d1d9;
+    line-height: 1.6;
+    font-size: 18px;
+    margin: 0;
+  }
+  
+  /* Search Form */
+  .hero form {
+    padding: 6px 6px 6px 20px;
+    width: min(90%, 500px);
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .hero form:focus-within {
+    border-color: #3a7bd5;
+    box-shadow: 0px 8px 25px rgba(58, 123, 213, 0.2);
+  }
+  
+  /* Input Field */
+  .hero input {
+    flex: 1;
+    font-size: 16px;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: white;
+    padding: 10px 0;
+    min-width: 120px;
+  }
+  
+  .hero input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  /* Button Styling */
+  .hero button {
+    border: none;
+    background: linear-gradient(90deg, #3a7bd5, #00d2ff);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  /* Button Hover Effect */
+  .hero button:hover {
+    box-shadow: 0px 4px 15px rgba(58, 123, 213, 0.4);
+    transform: translateY(-2px);
+  }
+  
+  .hero button:active {
+    transform: translateY(1px);
+  }
+  
+  /* Crypto Table */
+  .crypto-table {
+    max-width: 1100px;
+    margin: auto;
+    background: rgba(30, 35, 45, 0.5);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  /* Table Header */
+  .crypto-table .table-layout:first-child {
+    background: rgba(30, 35, 45, 0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 30px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #8b949e;
+  }
+  
+  /* Table Layout */
+  .table-layout {
+    display: grid;
+    grid-template-columns: 0.5fr 2.5fr 1.2fr 1fr 1.5fr;
+    padding: 18px 30px;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: white;
+    transition: background-color 0.2s ease;
+  }
+  
+  .table-layout:not(:first-child):hover {
+    background-color: rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+  }
+  
+  /* Coin Cell Styling */
+  .table-layout div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .table-layout div p {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .table-layout div p span:last-child {
+    font-size: 14px;
+    color: #8b949e;
+    margin-top: 3px;
+  }
+  
+  .table-layout div img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Price Styling */
+  .table-layout .price {
+    font-weight: 600;
+    font-size: 16px;
+  }
+  
+  /* Change Percentage Styling */
+  .table-layout .green {
+    color: #00dc82;
+    text-align: center;
+    background: rgba(0, 220, 130, 0.1);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    width: max-content;
+    margin: 0 auto;
+  }
+  
+  .table-layout .red {
+    color: #ff5252;
+    text-align: center;
+    background: rgba(255, 82, 82, 0.1);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    width: max-content;
+    margin: 0 auto;
+  }
+  
+  /* Market Cap Styling */
+  .market-cap {
+    text-align: right;
+    font-weight: 600;
+  }
+  
+  /* Rank Number */
+  .rank-number {
+    color: #8b949e;
+    font-size: 15px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 992px) {
+    .table-layout {
+      grid-template-columns: 0.5fr 2fr 1fr 1fr 1.2fr;
+      padding: 15px 20px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .home {
+      padding: 0 15px 80px;
+    }
+    
+    .hero {
+      margin: 60px auto;
+    }
+    
+    .hero h1 {
+      font-size: 36px;
+    }
+    
+    .hero p {
+      width: 90%;
+      font-size: 16px;
+    }
+    
+    .crypto-table {
+      border-radius: 12px;
+    }
+    
+    .table-layout {
+      grid-template-columns: 0.5fr 2fr 1fr;
+      font-size: 14px;
+      padding: 12px 15px;
+    }
+    
+    .market-cap, .table-layout:first-child p:nth-child(5) {
+      display: none;
+    }
+    
+    .table-layout div img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero h1 {
+      font-size: 32px;
+    }
+    
+    .hero button {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+    
+    .table-layout {
+      grid-template-columns: 2fr 1fr;
+    }
+    
+    .table-layout:first-child p:nth-child(1),
+    .table-layout:not(:first-child) p:first-child {
+      display: none;
+    }
+  }
